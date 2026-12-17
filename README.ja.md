@@ -9,7 +9,7 @@
 
 # nexcore-turbo
 
-**同じ 2コア・2GB のサーバーに、WordPress や Django のサイトを10倍以上載せるための設定集です。**
+**同じ 2コア・2GB のサーバーに、WordPress や Django のサイトを10倍以上載せられる高密度ホスティングOSSです。**
 
 | 2コア・2GB に載ったサイト数 | 従来の構成 | nexcore-turbo |
 |---|---|---|

@@ -9,7 +9,7 @@
 
 # nexcore-turbo
 
-**A set of configurations for fitting more than 10 times as many WordPress or Django sites on the same 2-core, 2 GB server.**
+**Open-source high-density hosting: fit more than 10 times as many WordPress or Django sites on the same 2-core, 2 GB server.**
 
 | Sites that fit on 2 cores / 2 GB | Conventional setup | nexcore-turbo |
 |---|---|---|
