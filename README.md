@@ -18,6 +18,19 @@
 | **Django**, heavy load (about 40,000 PV per site per day) | 26 sites | **600 sites** (about 23x) |
 | **Django**, typical load (about 4,300 PV per site per day) | 26 sites (memory-bound) | **1,000+ sites** (about 38x or more; measurement stopped at 1,000) |
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/bench-wordpress-heavy-en-dark.svg">
+    <img src="docs/assets/bench-wordpress-heavy-en-light.svg" alt="WordPress under heavy load: total memory and p95 response time by number of sites" width="860">
+  </picture>
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/bench-django-heavy-en-dark.svg">
+    <img src="docs/assets/bench-django-heavy-en-light.svg" alt="Django under heavy load: total memory and p95 response time by number of sites" width="860">
+  </picture>
+</p>
+
 The conventional setup is "one site = one official WordPress container" for WordPress, and "one site = one container with 2 gunicorn workers" for Django.
 nexcore-turbo is `docker/multisite` for WordPress and `docker/python-multisite` for Django.
 
@@ -313,6 +326,16 @@ Run on 2026-10-25. Pinned to 2 cores on a many-core x86_64 server, with the load
 
 **Heavy load (0.5 req/s per site = about 40,000 PV per day)**
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/bench-wordpress-heavy-en-dark.svg">
+    <img src="docs/assets/bench-wordpress-heavy-en-light.svg" alt="WordPress under heavy load: total memory and p95 response time by number of sites" width="860">
+  </picture>
+</p>
+
+<details>
+<summary>Show the numbers</summary>
+
 | | Sites | p95 response time | p95 search | Errors | Total memory | CPU | Result |
 |---|---|---|---|---|---|---|---|
 | Conventional | 12 | 160ms | 150ms | 0 | 1,721MB | 88% | Pass |
@@ -323,16 +346,21 @@ Run on 2026-10-25. Pinned to 2 cores on a many-core x86_64 server, with the load
 | nexcore-turbo | 150 | 140ms | 314ms | 0 | 735MB | 113% | Pass |
 | nexcore-turbo | 200 | 165ms | 424ms | 3 (out of about 6,000) | 893MB | 154% | Fail (errors) |
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/bench-wordpress-heavy-en-dark.svg">
-    <img src="docs/assets/bench-wordpress-heavy-en-light.svg" alt="WordPress under heavy load: total memory and p95 response time by number of sites" width="860">
-  </picture>
-</p>
+</details>
 
 (CPU maxes out at 200% on 2 cores. The conventional setup has no cache, so the initial rendering of all pages was skipped and only the warmup run was done. Raw data: [conventional](docs/density-2026-10-25-baseline.txt), [nexcore-turbo](docs/density-2026-10-25-turbo-heavy.txt))
 
 **Typical load (0.05 req/s per site = about 4,300 PV per day)**
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/bench-wordpress-typical-en-dark.svg">
+    <img src="docs/assets/bench-wordpress-typical-en-light.svg" alt="WordPress under typical load: total memory and p95 response time by number of sites" width="860">
+  </picture>
+</p>
+
+<details>
+<summary>Show the numbers</summary>
 
 | | Sites | p95 response time | p95 search | Errors | Total memory | CPU | Result |
 |---|---|---|---|---|---|---|---|
@@ -341,12 +369,7 @@ Run on 2026-10-25. Pinned to 2 cores on a many-core x86_64 server, with the load
 | nexcore-turbo | 400 | 190ms | 221ms | 0 | 1,058MB | 135% | Pass |
 | nexcore-turbo | 600 | timeout | timeout | 951 | 2,185MB | 200% | Fail |
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/bench-wordpress-typical-en-dark.svg">
-    <img src="docs/assets/bench-wordpress-typical-en-light.svg" alt="WordPress under typical load: total memory and p95 response time by number of sites" width="860">
-  </picture>
-</p>
+</details>
 
 (The conventional setup had CPU to spare and stopped on memory even under heavy load, so it was judged to top out at 14 sites based on idle memory. Raw data: [nexcore-turbo](docs/density-2026-10-25-turbo-typical.txt))
 
@@ -363,6 +386,16 @@ In both cases the sites are the demo blog (10 posts, SQLite), and there is no DB
 
 **Heavy load (0.5 req/s per site)**
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/bench-django-heavy-en-dark.svg">
+    <img src="docs/assets/bench-django-heavy-en-light.svg" alt="Django under heavy load: total memory and p95 response time by number of sites" width="860">
+  </picture>
+</p>
+
+<details>
+<summary>Show the numbers</summary>
+
 | | Sites | p95 response time | p95 search | Errors | Total memory | CPU | Sites running | Result |
 |---|---|---|---|---|---|---|---|---|
 | Conventional | 24 | 6ms | 6ms | 0 | 1,799MB | 5% | 24 | Pass |
@@ -375,16 +408,21 @@ In both cases the sites are the demo blog (10 posts, SQLite), and there is no DB
 | nexcore-turbo | 600 | 201ms | 513ms | 0 | 1,687MB | 194% | 59 | Pass |
 | nexcore-turbo | 700 | 741ms | 5,512ms | 57 | 1,425MB | 201% | 58 | Fail (CPU) |
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/bench-django-heavy-en-dark.svg">
-    <img src="docs/assets/bench-django-heavy-en-light.svg" alt="Django under heavy load: total memory and p95 response time by number of sites" width="860">
-  </picture>
-</p>
+</details>
 
 (Runs up to 400 sites and runs from 500 sites were measured on separate, freshly created environments)
 
 **Typical load (0.05 req/s per site)**
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/bench-django-typical-en-dark.svg">
+    <img src="docs/assets/bench-django-typical-en-light.svg" alt="Django under typical load: total memory and p95 response time by number of sites" width="860">
+  </picture>
+</p>
+
+<details>
+<summary>Show the numbers</summary>
 
 | | Sites | p95 response time | p95 search | Errors | Total memory | CPU | Sites running | Result |
 |---|---|---|---|---|---|---|---|---|
@@ -395,12 +433,7 @@ In both cases the sites are the demo blog (10 posts, SQLite), and there is no DB
 | nexcore-turbo | 800 | 63ms | 82ms | 0 | 1,355MB | 32% | 47 | Pass |
 | nexcore-turbo | 1,000 | 160ms | 187ms | 0 | 1,700MB | 59% | 58 | Pass |
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/bench-django-typical-en-dark.svg">
-    <img src="docs/assets/bench-django-typical-en-light.svg" alt="Django under typical load: total memory and p95 response time by number of sites" width="860">
-  </picture>
-</p>
+</details>
 
 (Raw data: [conventional](docs/density-2026-10-25-django-baseline.txt), [heavy load](docs/density-2026-10-25-django-heavy.txt), [typical load](docs/density-2026-10-25-django-typical.txt))
 

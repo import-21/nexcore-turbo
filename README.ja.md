@@ -18,6 +18,19 @@
 | **Django** 重い負荷（1サイト1日 約4万PV） | 26サイト | **600サイト**（約23倍） |
 | **Django** 標準的な負荷（1サイト1日 約4,300PV） | 26サイト（メモリで頭打ち） | **1,000サイト以上**（約38倍以上。1,000で計測を打ち切り） |
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/bench-wordpress-heavy-ja-dark.svg">
+    <img src="docs/assets/bench-wordpress-heavy-ja-light.svg" alt="WordPress 重い負荷：サイト数ごとのメモリ合計と応答時間95%値" width="860">
+  </picture>
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/bench-django-heavy-ja-dark.svg">
+    <img src="docs/assets/bench-django-heavy-ja-light.svg" alt="Django 重い負荷：サイト数ごとのメモリ合計と応答時間95%値" width="860">
+  </picture>
+</p>
+
 従来の構成は、WordPress が「1サイト＝公式 WordPress コンテナ1つ」、Django が「1サイト＝コンテナ1つで gunicorn のワーカー2つ」です。
 nexcore-turbo は WordPress が `docker/multisite`、Django が `docker/python-multisite` です。
 
@@ -313,6 +326,16 @@ Apache を PHP の前に置く構成、LiteSpeed。
 
 **重い負荷（1サイトあたり毎秒0.5件＝1日 約4万PV）**
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/bench-wordpress-heavy-ja-dark.svg">
+    <img src="docs/assets/bench-wordpress-heavy-ja-light.svg" alt="WordPress 重い負荷：サイト数ごとのメモリ合計と応答時間95%値" width="860">
+  </picture>
+</p>
+
+<details>
+<summary>数値を表で見る</summary>
+
 | | サイト数 | 応答時間 95%値 | 検索の95%値 | エラー | メモリ合計 | CPU | 判定 |
 |---|---|---|---|---|---|---|---|
 | 従来 | 12 | 160ms | 150ms | 0 | 1,721MB | 88% | 合格 |
@@ -323,16 +346,21 @@ Apache を PHP の前に置く構成、LiteSpeed。
 | nexcore-turbo | 150 | 140ms | 314ms | 0 | 735MB | 113% | 合格 |
 | nexcore-turbo | 200 | 165ms | 424ms | 3（約6,000件中） | 893MB | 154% | 不合格（エラー） |
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/bench-wordpress-heavy-ja-dark.svg">
-    <img src="docs/assets/bench-wordpress-heavy-ja-light.svg" alt="WordPress 重い負荷：サイト数ごとのメモリ合計と応答時間95%値" width="860">
-  </picture>
-</p>
+</details>
 
 （CPU は2コアで200%が上限。従来の構成はキャッシュを持たないため、全ページの事前表示は省き準備運転のみ。生データ：[従来](docs/density-2026-10-25-baseline.txt)、[nexcore-turbo](docs/density-2026-10-25-turbo-heavy.txt)）
 
 **標準的な負荷（1サイトあたり毎秒0.05件＝1日 約4,300PV）**
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/bench-wordpress-typical-ja-dark.svg">
+    <img src="docs/assets/bench-wordpress-typical-ja-light.svg" alt="WordPress 標準的な負荷：サイト数ごとのメモリ合計と応答時間95%値" width="860">
+  </picture>
+</p>
+
+<details>
+<summary>数値を表で見る</summary>
 
 | | サイト数 | 応答時間 95%値 | 検索の95%値 | エラー | メモリ合計 | CPU | 判定 |
 |---|---|---|---|---|---|---|---|
@@ -341,12 +369,7 @@ Apache を PHP の前に置く構成、LiteSpeed。
 | nexcore-turbo | 400 | 190ms | 221ms | 0 | 1,058MB | 135% | 合格 |
 | nexcore-turbo | 600 | タイムアウト | タイムアウト | 951 | 2,185MB | 200% | 不合格 |
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/bench-wordpress-typical-ja-dark.svg">
-    <img src="docs/assets/bench-wordpress-typical-ja-light.svg" alt="WordPress 標準的な負荷：サイト数ごとのメモリ合計と応答時間95%値" width="860">
-  </picture>
-</p>
+</details>
 
 （従来の構成は重い負荷でも CPU に余裕がありメモリで止まったため、待機時のメモリから14サイトで頭打ちと判断。生データ：[nexcore-turbo](docs/density-2026-10-25-turbo-typical.txt)）
 
@@ -363,6 +386,16 @@ nexcore-turbo はメモリに余裕があり、CPU（キャッシュの効かな
 
 **重い負荷（1サイトあたり毎秒0.5件）**
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/bench-django-heavy-ja-dark.svg">
+    <img src="docs/assets/bench-django-heavy-ja-light.svg" alt="Django 重い負荷：サイト数ごとのメモリ合計と応答時間95%値" width="860">
+  </picture>
+</p>
+
+<details>
+<summary>数値を表で見る</summary>
+
 | | サイト数 | 応答時間 95%値 | 検索の95%値 | エラー | メモリ合計 | CPU | 動いていたサイト数 | 判定 |
 |---|---|---|---|---|---|---|---|---|
 | 従来 | 24 | 6ms | 6ms | 0 | 1,799MB | 5% | 24 | 合格 |
@@ -375,16 +408,21 @@ nexcore-turbo はメモリに余裕があり、CPU（キャッシュの効かな
 | nexcore-turbo | 600 | 201ms | 513ms | 0 | 1,687MB | 194% | 59 | 合格 |
 | nexcore-turbo | 700 | 741ms | 5,512ms | 57 | 1,425MB | 201% | 58 | 不合格（CPU） |
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/bench-django-heavy-ja-dark.svg">
-    <img src="docs/assets/bench-django-heavy-ja-light.svg" alt="Django 重い負荷：サイト数ごとのメモリ合計と応答時間95%値" width="860">
-  </picture>
-</p>
+</details>
 
 （400サイトまでと500サイトからは、別々に新しく作った環境での計測です）
 
 **標準的な負荷（1サイトあたり毎秒0.05件）**
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/bench-django-typical-ja-dark.svg">
+    <img src="docs/assets/bench-django-typical-ja-light.svg" alt="Django 標準的な負荷：サイト数ごとのメモリ合計と応答時間95%値" width="860">
+  </picture>
+</p>
+
+<details>
+<summary>数値を表で見る</summary>
 
 | | サイト数 | 応答時間 95%値 | 検索の95%値 | エラー | メモリ合計 | CPU | 動いていたサイト数 | 判定 |
 |---|---|---|---|---|---|---|---|---|
@@ -395,12 +433,7 @@ nexcore-turbo はメモリに余裕があり、CPU（キャッシュの効かな
 | nexcore-turbo | 800 | 63ms | 82ms | 0 | 1,355MB | 32% | 47 | 合格 |
 | nexcore-turbo | 1,000 | 160ms | 187ms | 0 | 1,700MB | 59% | 58 | 合格 |
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/bench-django-typical-ja-dark.svg">
-    <img src="docs/assets/bench-django-typical-ja-light.svg" alt="Django 標準的な負荷：サイト数ごとのメモリ合計と応答時間95%値" width="860">
-  </picture>
-</p>
+</details>
 
 （生データ：[従来](docs/density-2026-10-25-django-baseline.txt)、[重い負荷](docs/density-2026-10-25-django-heavy.txt)、[標準的な負荷](docs/density-2026-10-25-django-typical.txt)）
 
