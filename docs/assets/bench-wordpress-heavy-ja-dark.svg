@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="350" viewBox="0 0 860 350" font-family="system-ui,-apple-system,Segoe UI,Noto Sans,Noto Sans CJK JP,Hiragino Sans,sans-serif" font-size="12">
+<rect width="860" height="350" rx="6" fill="#0d1117"/>
+<text x="20.0" y="28.0" fill="#efefef" text-anchor="start" font-size="15" font-weight="600">WordPress・重い負荷（1サイトあたり毎秒0.5件）</text>
+<line x1="20" x2="42" y1="54" y2="54" stroke="#e76624" stroke-width="2"/><circle cx="31" cy="54" r="4.5" fill="#e76624"/>
+<text x="49.0" y="58.0" fill="#efefef" text-anchor="start" >従来の構成</text>
+<line x1="155" x2="177" y1="54" y2="54" stroke="#338ced" stroke-width="2"/><circle cx="166" cy="54" r="4.5" fill="#338ced"/>
+<text x="184.0" y="58.0" fill="#efefef" text-anchor="start" >nexcore-turbo</text>
+<path d="M296 49l10 10M306 49l-10 10" stroke="#efefef" stroke-width="2.5" stroke-linecap="round"/>
+<text x="319.0" y="58.0" fill="#efefef" text-anchor="start" >不合格の点</text>
+<line x1="425" x2="447" y1="54" y2="54" stroke="#9c9c9c" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="454.0" y="58.0" fill="#efefef" text-anchor="start" >合格ライン</text>
+<text x="28.0" y="86.0" fill="#efefef" text-anchor="start" >メモリ合計 (MB)</text>
+<line x1="68" x2="403" y1="290.0" y2="290.0" stroke="#303030"/>
+<text x="61.0" y="294.0" fill="#9c9c9c" text-anchor="end" >0</text>
+<line x1="68" x2="403" y1="252.0" y2="252.0" stroke="#303030"/>
+<text x="61.0" y="256.0" fill="#9c9c9c" text-anchor="end" >500</text>
+<line x1="68" x2="403" y1="214.0" y2="214.0" stroke="#303030"/>
+<text x="61.0" y="218.0" fill="#9c9c9c" text-anchor="end" >1,000</text>
+<line x1="68" x2="403" y1="176.0" y2="176.0" stroke="#303030"/>
+<text x="61.0" y="180.0" fill="#9c9c9c" text-anchor="end" >1,500</text>
+<line x1="68" x2="403" y1="138.0" y2="138.0" stroke="#303030"/>
+<text x="61.0" y="142.0" fill="#9c9c9c" text-anchor="end" >2,000</text>
+<line x1="68" x2="403" y1="100.0" y2="100.0" stroke="#303030"/>
+<text x="61.0" y="104.0" fill="#9c9c9c" text-anchor="end" >2,500</text>
+<text x="78.9" y="308.0" fill="#9c9c9c" text-anchor="middle" >10</text>
+<text x="150.5" y="308.0" fill="#9c9c9c" text-anchor="middle" >20</text>
+<text x="245.3" y="308.0" fill="#9c9c9c" text-anchor="middle" >50</text>
+<text x="316.9" y="308.0" fill="#9c9c9c" text-anchor="middle" >100</text>
+<text x="388.6" y="308.0" fill="#9c9c9c" text-anchor="middle" >200</text>
+<text x="235.5" y="328.0" fill="#9c9c9c" text-anchor="middle" >サイト数（対数目盛）</text>
+<line x1="68" x2="403" y1="134.4" y2="134.4" stroke="#9c9c9c" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="403.0" y="128.4" fill="#9c9c9c" text-anchor="end" >2,048 MB</text>
+<polyline points="78.9,183.1 97.7,159.2 106.0,146.9 113.7,139.4 120.8,129.8" fill="none" stroke="#e76624" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="78.9" cy="183.1" r="4.5" fill="#e76624" stroke="#0d1117" stroke-width="1.5"/>
+<circle cx="97.7" cy="159.2" r="4.5" fill="#e76624" stroke="#0d1117" stroke-width="1.5"/>
+<circle cx="106.0" cy="146.9" r="4.5" fill="#e76624" stroke="#0d1117" stroke-width="1.5"/>
+<circle cx="113.7" cy="139.4" r="4.5" fill="#e76624" stroke="#0d1117" stroke-width="1.5"/>
+<path d="M115.8 124.8l10 10M125.8 124.8l-10 10" stroke="#e76624" stroke-width="3" stroke-linecap="round"/>
+<polyline points="287.2,256.7 316.9,251.5 358.8,234.1 388.6,222.1" fill="none" stroke="#338ced" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="287.2" cy="256.7" r="4.5" fill="#338ced" stroke="#0d1117" stroke-width="1.5"/>
+<circle cx="316.9" cy="251.5" r="4.5" fill="#338ced" stroke="#0d1117" stroke-width="1.5"/>
+<circle cx="358.8" cy="234.1" r="4.5" fill="#338ced" stroke="#0d1117" stroke-width="1.5"/>
+<path d="M383.6 217.1l10 10M393.6 217.1l-10 10" stroke="#338ced" stroke-width="3" stroke-linecap="round"/>
+<text x="453.0" y="86.0" fill="#efefef" text-anchor="start" >応答時間 95%値 (ms)</text>
+<line x1="493" x2="828" y1="290.0" y2="290.0" stroke="#303030"/>
+<text x="486.0" y="294.0" fill="#9c9c9c" text-anchor="end" >0</text>
+<line x1="493" x2="828" y1="258.3" y2="258.3" stroke="#303030"/>
+<text x="486.0" y="262.3" fill="#9c9c9c" text-anchor="end" >100</text>
+<line x1="493" x2="828" y1="226.7" y2="226.7" stroke="#303030"/>
+<text x="486.0" y="230.7" fill="#9c9c9c" text-anchor="end" >200</text>
+<line x1="493" x2="828" y1="195.0" y2="195.0" stroke="#303030"/>
+<text x="486.0" y="199.0" fill="#9c9c9c" text-anchor="end" >300</text>
+<line x1="493" x2="828" y1="163.3" y2="163.3" stroke="#303030"/>
+<text x="486.0" y="167.3" fill="#9c9c9c" text-anchor="end" >400</text>
+<line x1="493" x2="828" y1="131.7" y2="131.7" stroke="#303030"/>
+<text x="486.0" y="135.7" fill="#9c9c9c" text-anchor="end" >500</text>
+<line x1="493" x2="828" y1="100.0" y2="100.0" stroke="#303030"/>
+<text x="486.0" y="104.0" fill="#9c9c9c" text-anchor="end" >600</text>
+<text x="503.9" y="308.0" fill="#9c9c9c" text-anchor="middle" >10</text>
+<text x="575.5" y="308.0" fill="#9c9c9c" text-anchor="middle" >20</text>
+<text x="670.3" y="308.0" fill="#9c9c9c" text-anchor="middle" >50</text>
+<text x="741.9" y="308.0" fill="#9c9c9c" text-anchor="middle" >100</text>
+<text x="813.6" y="308.0" fill="#9c9c9c" text-anchor="middle" >200</text>
+<text x="660.5" y="328.0" fill="#9c9c9c" text-anchor="middle" >サイト数（対数目盛）</text>
+<line x1="493" x2="828" y1="131.7" y2="131.7" stroke="#9c9c9c" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="499.0" y="125.7" fill="#9c9c9c" text-anchor="start" >500 ms</text>
+<polyline points="503.9,238.1 522.7,239.3 531.0,238.7 538.7,239.3 545.8,240.3" fill="none" stroke="#e76624" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="503.9" cy="238.1" r="4.5" fill="#e76624" stroke="#0d1117" stroke-width="1.5"/>
+<circle cx="522.7" cy="239.3" r="4.5" fill="#e76624" stroke="#0d1117" stroke-width="1.5"/>
+<circle cx="531.0" cy="238.7" r="4.5" fill="#e76624" stroke="#0d1117" stroke-width="1.5"/>
+<circle cx="538.7" cy="239.3" r="4.5" fill="#e76624" stroke="#0d1117" stroke-width="1.5"/>
+<path d="M540.8 235.3l10 10M550.8 235.3l-10 10" stroke="#e76624" stroke-width="3" stroke-linecap="round"/>
+<polyline points="712.2,247.6 741.9,247.9 783.8,245.7 813.6,237.8" fill="none" stroke="#338ced" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="712.2" cy="247.6" r="4.5" fill="#338ced" stroke="#0d1117" stroke-width="1.5"/>
+<circle cx="741.9" cy="247.9" r="4.5" fill="#338ced" stroke="#0d1117" stroke-width="1.5"/>
+<circle cx="783.8" cy="245.7" r="4.5" fill="#338ced" stroke="#0d1117" stroke-width="1.5"/>
+<path d="M808.6 232.8l10 10M818.6 232.8l-10 10" stroke="#338ced" stroke-width="3" stroke-linecap="round"/>
+</svg>

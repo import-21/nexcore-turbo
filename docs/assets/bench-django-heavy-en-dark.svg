@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="350" viewBox="0 0 860 350" font-family="system-ui,-apple-system,Segoe UI,Noto Sans,Noto Sans CJK JP,Hiragino Sans,sans-serif" font-size="12">
+<rect width="860" height="350" rx="6" fill="#0d1117"/>
+<text x="20.0" y="28.0" fill="#efefef" text-anchor="start" font-size="15" font-weight="600">Django, heavy load (0.5 req/s per site)</text>
+<line x1="20" x2="42" y1="54" y2="54" stroke="#e76624" stroke-width="2"/><circle cx="31" cy="54" r="4.5" fill="#e76624"/>
+<text x="49.0" y="58.0" fill="#efefef" text-anchor="start" >Conventional</text>
+<line x1="155" x2="177" y1="54" y2="54" stroke="#338ced" stroke-width="2"/><circle cx="166" cy="54" r="4.5" fill="#338ced"/>
+<text x="184.0" y="58.0" fill="#efefef" text-anchor="start" >nexcore-turbo</text>
+<path d="M296 49l10 10M306 49l-10 10" stroke="#efefef" stroke-width="2.5" stroke-linecap="round"/>
+<text x="319.0" y="58.0" fill="#efefef" text-anchor="start" >Failed step</text>
+<line x1="425" x2="447" y1="54" y2="54" stroke="#9c9c9c" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="454.0" y="58.0" fill="#efefef" text-anchor="start" >Pass limit</text>
+<text x="28.0" y="86.0" fill="#efefef" text-anchor="start" >Total memory (MB)</text>
+<line x1="68" x2="403" y1="290.0" y2="290.0" stroke="#303030"/>
+<text x="61.0" y="294.0" fill="#9c9c9c" text-anchor="end" >0</text>
+<line x1="68" x2="403" y1="252.0" y2="252.0" stroke="#303030"/>
+<text x="61.0" y="256.0" fill="#9c9c9c" text-anchor="end" >500</text>
+<line x1="68" x2="403" y1="214.0" y2="214.0" stroke="#303030"/>
+<text x="61.0" y="218.0" fill="#9c9c9c" text-anchor="end" >1,000</text>
+<line x1="68" x2="403" y1="176.0" y2="176.0" stroke="#303030"/>
+<text x="61.0" y="180.0" fill="#9c9c9c" text-anchor="end" >1,500</text>
+<line x1="68" x2="403" y1="138.0" y2="138.0" stroke="#303030"/>
+<text x="61.0" y="142.0" fill="#9c9c9c" text-anchor="end" >2,000</text>
+<line x1="68" x2="403" y1="100.0" y2="100.0" stroke="#303030"/>
+<text x="61.0" y="104.0" fill="#9c9c9c" text-anchor="end" >2,500</text>
+<text x="82.0" y="308.0" fill="#9c9c9c" text-anchor="middle" >20</text>
+<text x="161.2" y="308.0" fill="#9c9c9c" text-anchor="middle" >50</text>
+<text x="221.1" y="308.0" fill="#9c9c9c" text-anchor="middle" >100</text>
+<text x="281.1" y="308.0" fill="#9c9c9c" text-anchor="middle" >200</text>
+<text x="360.2" y="308.0" fill="#9c9c9c" text-anchor="middle" >500</text>
+<text x="235.5" y="328.0" fill="#9c9c9c" text-anchor="middle" >Sites (log scale)</text>
+<line x1="68" x2="403" y1="134.4" y2="134.4" stroke="#9c9c9c" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="403.0" y="128.4" fill="#9c9c9c" text-anchor="end" >2,048 MB</text>
+<polyline points="82.0,176.2 97.8,153.3 104.7,141.8 111.1,130.2" fill="none" stroke="#e76624" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="82.0" cy="176.2" r="4.5" fill="#e76624" stroke="#0d1117" stroke-width="1.5"/>
+<circle cx="97.8" cy="153.3" r="4.5" fill="#e76624" stroke="#0d1117" stroke-width="1.5"/>
+<circle cx="104.7" cy="141.8" r="4.5" fill="#e76624" stroke="#0d1117" stroke-width="1.5"/>
+<path d="M106.1 125.2l10 10M116.1 125.2l-10 10" stroke="#e76624" stroke-width="3" stroke-linecap="round"/>
+<polyline points="221.1,201.8 256.2,176.7 281.1,175.6 300.3,172.7 316.1,169.5 341.0,171.0" fill="none" stroke="#338ced" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="221.1" cy="201.8" r="4.5" fill="#338ced" stroke="#0d1117" stroke-width="1.5"/>
+<circle cx="256.2" cy="176.7" r="4.5" fill="#338ced" stroke="#0d1117" stroke-width="1.5"/>
+<circle cx="281.1" cy="175.6" r="4.5" fill="#338ced" stroke="#0d1117" stroke-width="1.5"/>
+<circle cx="300.3" cy="172.7" r="4.5" fill="#338ced" stroke="#0d1117" stroke-width="1.5"/>
+<circle cx="316.1" cy="169.5" r="4.5" fill="#338ced" stroke="#0d1117" stroke-width="1.5"/>
+<circle cx="341.0" cy="171.0" r="4.5" fill="#338ced" stroke="#0d1117" stroke-width="1.5"/>
+<polyline points="360.2,165.3 376.0,161.8 389.3,181.7" fill="none" stroke="#338ced" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="360.2" cy="165.3" r="4.5" fill="#338ced" stroke="#0d1117" stroke-width="1.5"/>
+<circle cx="376.0" cy="161.8" r="4.5" fill="#338ced" stroke="#0d1117" stroke-width="1.5"/>
+<path d="M384.3 176.7l10 10M394.3 176.7l-10 10" stroke="#338ced" stroke-width="3" stroke-linecap="round"/>
+<text x="453.0" y="86.0" fill="#efefef" text-anchor="start" >Response time, 95th percentile (ms)</text>
+<line x1="493" x2="828" y1="290.0" y2="290.0" stroke="#303030"/>
+<text x="486.0" y="294.0" fill="#9c9c9c" text-anchor="end" >0</text>
+<line x1="493" x2="828" y1="266.2" y2="266.2" stroke="#303030"/>
+<text x="486.0" y="270.2" fill="#9c9c9c" text-anchor="end" >100</text>
+<line x1="493" x2="828" y1="242.5" y2="242.5" stroke="#303030"/>
+<text x="486.0" y="246.5" fill="#9c9c9c" text-anchor="end" >200</text>
+<line x1="493" x2="828" y1="218.8" y2="218.8" stroke="#303030"/>
+<text x="486.0" y="222.8" fill="#9c9c9c" text-anchor="end" >300</text>
+<line x1="493" x2="828" y1="195.0" y2="195.0" stroke="#303030"/>
+<text x="486.0" y="199.0" fill="#9c9c9c" text-anchor="end" >400</text>
+<line x1="493" x2="828" y1="171.2" y2="171.2" stroke="#303030"/>
+<text x="486.0" y="175.2" fill="#9c9c9c" text-anchor="end" >500</text>
+<line x1="493" x2="828" y1="147.5" y2="147.5" stroke="#303030"/>
+<text x="486.0" y="151.5" fill="#9c9c9c" text-anchor="end" >600</text>
+<line x1="493" x2="828" y1="123.8" y2="123.8" stroke="#303030"/>
+<text x="486.0" y="127.8" fill="#9c9c9c" text-anchor="end" >700</text>
+<line x1="493" x2="828" y1="100.0" y2="100.0" stroke="#303030"/>
+<text x="486.0" y="104.0" fill="#9c9c9c" text-anchor="end" >800</text>
+<text x="507.0" y="308.0" fill="#9c9c9c" text-anchor="middle" >20</text>
+<text x="586.2" y="308.0" fill="#9c9c9c" text-anchor="middle" >50</text>
+<text x="646.1" y="308.0" fill="#9c9c9c" text-anchor="middle" >100</text>
+<text x="706.1" y="308.0" fill="#9c9c9c" text-anchor="middle" >200</text>
+<text x="785.2" y="308.0" fill="#9c9c9c" text-anchor="middle" >500</text>
+<text x="660.5" y="328.0" fill="#9c9c9c" text-anchor="middle" >Sites (log scale)</text>
+<line x1="493" x2="828" y1="171.2" y2="171.2" stroke="#9c9c9c" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="499.0" y="165.2" fill="#9c9c9c" text-anchor="start" >500 ms</text>
+<polyline points="507.0,288.1 522.8,288.6 529.7,288.6 536.1,287.9" fill="none" stroke="#e76624" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="507.0" cy="288.1" r="4.5" fill="#e76624" stroke="#0d1117" stroke-width="1.5"/>
+<circle cx="522.8" cy="288.6" r="4.5" fill="#e76624" stroke="#0d1117" stroke-width="1.5"/>
+<circle cx="529.7" cy="288.6" r="4.5" fill="#e76624" stroke="#0d1117" stroke-width="1.5"/>
+<path d="M531.1 282.9l10 10M541.1 282.9l-10 10" stroke="#e76624" stroke-width="3" stroke-linecap="round"/>
+<polyline points="646.1,276.9 681.2,270.3 706.1,252.0 725.3,251.8 741.1,252.0 766.0,251.5" fill="none" stroke="#338ced" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="646.1" cy="276.9" r="4.5" fill="#338ced" stroke="#0d1117" stroke-width="1.5"/>
+<circle cx="681.2" cy="270.3" r="4.5" fill="#338ced" stroke="#0d1117" stroke-width="1.5"/>
+<circle cx="706.1" cy="252.0" r="4.5" fill="#338ced" stroke="#0d1117" stroke-width="1.5"/>
+<circle cx="725.3" cy="251.8" r="4.5" fill="#338ced" stroke="#0d1117" stroke-width="1.5"/>
+<circle cx="741.1" cy="252.0" r="4.5" fill="#338ced" stroke="#0d1117" stroke-width="1.5"/>
+<circle cx="766.0" cy="251.5" r="4.5" fill="#338ced" stroke="#0d1117" stroke-width="1.5"/>
+<polyline points="785.2,251.3 801.0,242.3 814.3,114.0" fill="none" stroke="#338ced" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="785.2" cy="251.3" r="4.5" fill="#338ced" stroke="#0d1117" stroke-width="1.5"/>
+<circle cx="801.0" cy="242.3" r="4.5" fill="#338ced" stroke="#0d1117" stroke-width="1.5"/>
+<path d="M809.3 109.0l10 10M819.3 109.0l-10 10" stroke="#338ced" stroke-width="3" stroke-linecap="round"/>
+<text x="20.0" y="341.0" fill="#9c9c9c" text-anchor="start" font-size="11">400 and 500 sites are separate runs, so they are not connected</text>
+</svg>
