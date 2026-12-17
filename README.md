@@ -351,7 +351,7 @@ Run on 2026-10-25. Pinned to 2 cores on a many-core x86_64 server, with the load
 (The conventional setup had CPU to spare and stopped on memory even under heavy load, so it was judged to top out at 14 sites based on idle memory. Raw data: [nexcore-turbo](docs/density-2026-10-25-turbo-typical.txt))
 
 The conventional setup uses about 130 MB per site even with no traffic, so memory sets the limit regardless of load.
-nexcore-turbo has memory to spare, and CPU (work such as uncacheable searches) sets the limit. At 600 sites the CPU was pinned at 100%, waiting PHP processes piled up, and memory was exceeded as well.
+nexcore-turbo has memory to spare, and CPU (work such as uncacheable searches) sets the limit. At 600 sites the CPU was pinned at 200% (both cores), waiting PHP processes piled up, and memory was exceeded as well.
 
 ### Django
 
